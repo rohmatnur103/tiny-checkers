@@ -1,6 +1,6 @@
-![checkers](https://make.fun/badges/checkers/tiny-checkers-01-run-20261201)
-[![build](https://make.fun/badges/build/tiny-checkers-01-run-20261201)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![license](https://make.fun/badges/license/tiny-checkers-01-run-20261201)](https://github.com/rohmatnur103/tiny-checkers/blob/main/LICENSE)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/rohmatnur103/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/rohmatnur103/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 # Tiny Checkers — strongest engine in 4 KB of Python
 
